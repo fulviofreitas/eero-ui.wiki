@@ -20,17 +20,17 @@
 
 ## Authentication Flow
 
-1. User enters email/phone
-2. Eero sends OTP code via SMS/email
-3. User enters OTP in dashboard
-4. Backend stores Eero session token (30-day expiry)
-5. Dashboard uses httpOnly cookie for subsequent requests
+1.  User enters email/phone
+2.  Eero sends OTP code via SMS/email
+3.  User enters OTP in dashboard
+4.  Backend stores Eero session token (30-day expiry)
+5.  Dashboard uses httpOnly cookie for subsequent requests
 
 ## Session Management
 
 Sessions are encrypted and stored server-side. The session secret should be:
 
-- At least 32 bytes (64 hex characters)
-- Generated securely: `openssl rand -hex 32`
-- Kept confidential (never commit to Git)
-- Persistent across container restarts (use `.env` or secrets manager)
+*   At least 32 bytes (64 hex characters)
+*   Generated securely: `openssl rand -hex 32`
+*   Kept confidential (never commit to Git)
+*   Persistent across container restarts (use `.env` or secrets manager)

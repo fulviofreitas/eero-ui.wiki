@@ -2,10 +2,8 @@
 
 This project uses chained GitHub Actions workflows:
 
-```
-🧪 CI Pipeline  ──→  🚀 Release  ──→  🐳 Docker Build
-    (tests)        (semantic)       (multi-platform)
-```
+    🧪 CI Pipeline  ──→  🚀 Release  ──→  🐳 Docker Build
+        (tests)        (semantic)       (multi-platform)
 
 ## Workflows
 
@@ -30,9 +28,7 @@ Use [Conventional Commits](https://conventionalcommits.org) to trigger automatic
 
 Images are published to:
 
-```
-ghcr.io/fulviofreitas/eero-ui:latest
-ghcr.io/fulviofreitas/eero-ui:<version>
-```
+    ghcr.io/fulviofreitas/eero-ui:latest
+    ghcr.io/fulviofreitas/eero-ui:<version>
 
 Multi-platform support: `linux/amd64`, `linux/arm64`

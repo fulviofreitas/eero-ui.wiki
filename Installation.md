@@ -40,15 +40,15 @@ docker compose down
 ./start.sh --rebuild
 ```
 
----
+***
 
 ## 🛠️ Manual Setup
 
 ### Prerequisites
 
-- Python 3.12+
-- Node.js 18+
-- npm or pnpm
+*   Python 3.12+
+*   Node.js 18+
+*   npm or pnpm
 
 ### 1️⃣ Backend
 
@@ -77,6 +77,7 @@ npm install
 ### 3️⃣ Run Development Servers
 
 **Terminal 1 - Backend:**
+
 ```bash
 cd backend
 source venv/bin/activate
@@ -84,6 +85,7 @@ uvicorn app.main:app --reload --port 8000
 ```
 
 **Terminal 2 - Frontend:**
+
 ```bash
 cd frontend
 npm run dev
@@ -91,7 +93,7 @@ npm run dev
 
 Open http://localhost:5173
 
----
+***
 
 ## 🏭 Production Deployment
 
